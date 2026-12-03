@@ -45,13 +45,13 @@ I am Junteng Liu, a first-year Ph.D. candidate at the HKUST NLP Group, Hong Kong
   - Authors: Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He
   - Code: Universal_Truthfulness_Hyperplane.
 
-- **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**, *ICML 2024*, 2024.
+- **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**, *ICML 2024*, 2024. (Co-author)
   - Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He
 
-- **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models**, *NeurIPS 2023*, 2023.
+- **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models**, *NeurIPS 2023*, 2023. (Co-author)
   - Authors: Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He
 
-- **Composing Parameter-Efficient Modules with Arithmetic Operations**, *NeurIPS 2023*, 2023.
+- **Composing Parameter-Efficient Modules with Arithmetic Operations**, *NeurIPS 2023*, 2023. (Co-author)
   - Authors: Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He
 
 ## Skills
